@@ -1,0 +1,5 @@
+{
+  "name": "GLITCH-SIGN: AI Sign Translator",
+  "description": "A real-time AI sign language translator with a retro-futurist glitch aesthetic. Supports sign-to-speech and speech-to-sign translation.",
+  "requestFramePermissions": ["camera", "microphone"]
+}
